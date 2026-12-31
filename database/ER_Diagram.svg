@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 1020" width="1620" height="1020" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1620" height="1020" fill="#ffffff"/>
+<text x="810" y="26" text-anchor="middle" font-size="20" font-weight="700" fill="#111">GYM MANAGEMENT SYSTEM – Entity Relationship Diagram</text>
+<path d="M300,169.0 C330.0,169.0 330.0,139.0 360,139.0" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="360" cy="139.0" r="4" fill="#e07a10"/>
+<rect x="308.0" y="144.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="330.0" y="157.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : 1</text>
+<path d="M170.0,238 C170.0,238 170.0,330 170.0,330" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="170.0" cy="330" r="4" fill="#e07a10"/>
+<rect x="148.0" y="274.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="170.0" y="287.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : 1</text>
+<path d="M170.0,238 C170.0,238 170.0,520 170.0,520" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="170.0" cy="520" r="4" fill="#e07a10"/>
+<rect x="148.0" y="369.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="170.0" y="382.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M170.0,238 C170.0,238 170.0,760 170.0,760" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="170.0" cy="760" r="4" fill="#e07a10"/>
+<rect x="148.0" y="489.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="170.0" y="502.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M490.0,450 C490.0,450 490.0,298 490.0,298" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="490.0" cy="298" r="4" fill="#e07a10"/>
+<rect x="468.0" y="364.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="490.0" y="377.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M360,609.0 C330.0,609.0 330.0,549.0 300,549.0" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="300" cy="549.0" r="4" fill="#e07a10"/>
+<rect x="308.0" y="569.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="330.0" y="582.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M360,638 C330.0,638 330.0,780 300,780" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="300" cy="780" r="4" fill="#e07a10"/>
+<rect x="308.0" y="699.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="330.0" y="712.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M490.0,648 C490.0,648 490.0,760 490.0,760" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="490.0" cy="760" r="4" fill="#e07a10"/>
+<rect x="468.0" y="694.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="490.0" y="707.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M620,119.0 C655.0,119.0 655.0,169.0 690,169.0" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="690" cy="169.0" r="4" fill="#e07a10"/>
+<rect x="633.0" y="134.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="655.0" y="147.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M620,288 C655.0,288 655.0,290 690,290" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="690" cy="290" r="4" fill="#e07a10"/>
+<rect x="633.0" y="279.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="655.0" y="292.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M620,288 C655.0,288 655.0,520 690,520" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="690" cy="520" r="4" fill="#e07a10"/>
+<rect x="633.0" y="394.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="655.0" y="407.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M620,288 C820.0,288 820.0,290 1020,290" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="1020" cy="290" r="4" fill="#e07a10"/>
+<rect x="798.0" y="279.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="820.0" y="292.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M1020,119.0 C985.0,119.0 985.0,119.0 950,119.0" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="950" cy="119.0" r="4" fill="#e07a10"/>
+<rect x="963.0" y="109.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="985.0" y="122.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M950,188 C985.0,188 985.0,290 1020,290" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="1020" cy="290" r="4" fill="#e07a10"/>
+<rect x="963.0" y="229.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="985.0" y="242.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M620,869.0 C655.0,869.0 655.0,839.0 690,839.0" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="690" cy="839.0" r="4" fill="#e07a10"/>
+<rect x="633.0" y="844.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="655.0" y="857.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<path d="M1020,869.0 C985.0,869.0 985.0,859.0 950,859.0" fill="none" stroke="#e07a10" stroke-width="2"/>
+<circle cx="950" cy="859.0" r="4" fill="#e07a10"/>
+<rect x="963.0" y="854.0" width="44" height="18" rx="9" fill="#fff4e0" stroke="#e07a10"/>
+<text x="985.0" y="867.0" text-anchor="middle" font-size="11" font-weight="700" fill="#a34e00">1 : N</text>
+<rect x="40" y="40" width="260" height="198" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="40" y="40" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="40" y="62" width="260" height="8" fill="#1d1b20"/>
+<text x="170.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">USERS</text>
+<text x="52" y="86" font-size="12" font-weight="700" fill="#b00020">PK user_id</text>
+<text x="52" y="106" font-size="12" font-weight="400" fill="#222">full_name</text>
+<text x="52" y="126" font-size="12" font-weight="700" fill="#7a4b00">UK email</text>
+<text x="52" y="146" font-size="12" font-weight="400" fill="#222">password_hash</text>
+<text x="52" y="166" font-size="12" font-weight="400" fill="#222">phone</text>
+<text x="52" y="186" font-size="12" font-weight="400" fill="#222">role ENUM</text>
+<text x="52" y="206" font-size="12" font-weight="400" fill="#222">is_active</text>
+<text x="52" y="226" font-size="12" font-weight="400" fill="#222">created_at</text>
+<rect x="40" y="330" width="260" height="118" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="40" y="330" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="40" y="352" width="260" height="8" fill="#1d1b20"/>
+<text x="170.0" y="350" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">ADMINS</text>
+<text x="52" y="376" font-size="12" font-weight="700" fill="#b00020">PK admin_id</text>
+<text x="52" y="396" font-size="12" font-weight="700" fill="#0b5ed7">FK,UK user_id</text>
+<text x="52" y="416" font-size="12" font-weight="400" fill="#222">job_title</text>
+<text x="52" y="436" font-size="12" font-weight="400" fill="#222">access_level</text>
+<rect x="40" y="520" width="260" height="178" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="40" y="520" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="40" y="542" width="260" height="8" fill="#1d1b20"/>
+<text x="170.0" y="540" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">REVIEWS</text>
+<text x="52" y="566" font-size="12" font-weight="700" fill="#b00020">PK review_id</text>
+<text x="52" y="586" font-size="12" font-weight="700" fill="#0b5ed7">FK user_id</text>
+<text x="52" y="606" font-size="12" font-weight="700" fill="#0b5ed7">FK coach_id</text>
+<text x="52" y="626" font-size="12" font-weight="400" fill="#222">rating CHECK 1-5</text>
+<text x="52" y="646" font-size="12" font-weight="400" fill="#222">title</text>
+<text x="52" y="666" font-size="12" font-weight="400" fill="#222">comment</text>
+<text x="52" y="686" font-size="12" font-weight="400" fill="#222">status</text>
+<rect x="40" y="760" width="260" height="198" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="40" y="760" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="40" y="782" width="260" height="8" fill="#1d1b20"/>
+<text x="170.0" y="780" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">COACH_BOOKINGS</text>
+<text x="52" y="806" font-size="12" font-weight="700" fill="#b00020">PK booking_id</text>
+<text x="52" y="826" font-size="12" font-weight="700" fill="#0b5ed7">FK coach_id</text>
+<text x="52" y="846" font-size="12" font-weight="700" fill="#0b5ed7">FK user_id</text>
+<text x="52" y="866" font-size="12" font-weight="400" fill="#222">client_name</text>
+<text x="52" y="886" font-size="12" font-weight="400" fill="#222">client_email</text>
+<text x="52" y="906" font-size="12" font-weight="400" fill="#222">booking_date</text>
+<text x="52" y="926" font-size="12" font-weight="400" fill="#222">booking_time</text>
+<text x="52" y="946" font-size="12" font-weight="400" fill="#222">status</text>
+<rect x="360" y="40" width="260" height="258" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="360" y="40" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="360" y="62" width="260" height="8" fill="#1d1b20"/>
+<text x="490.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">MEMBERS</text>
+<text x="372" y="86" font-size="12" font-weight="700" fill="#b00020">PK member_id</text>
+<text x="372" y="106" font-size="12" font-weight="700" fill="#0b5ed7">FK,UK user_id</text>
+<text x="372" y="126" font-size="12" font-weight="700" fill="#0b5ed7">FK coach_id</text>
+<text x="372" y="146" font-size="12" font-weight="400" fill="#222">date_of_birth</text>
+<text x="372" y="166" font-size="12" font-weight="400" fill="#222">gender</text>
+<text x="372" y="186" font-size="12" font-weight="400" fill="#222">height_cm</text>
+<text x="372" y="206" font-size="12" font-weight="400" fill="#222">current_weight_kg</text>
+<text x="372" y="226" font-size="12" font-weight="400" fill="#222">fitness_goal</text>
+<text x="372" y="246" font-size="12" font-weight="400" fill="#222">activity_level</text>
+<text x="372" y="266" font-size="12" font-weight="400" fill="#222">experience_level</text>
+<text x="372" y="286" font-size="12" font-weight="400" fill="#222">dietary_preference</text>
+<rect x="360" y="450" width="260" height="198" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="360" y="450" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="360" y="472" width="260" height="8" fill="#1d1b20"/>
+<text x="490.0" y="470" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">COACHES</text>
+<text x="372" y="496" font-size="12" font-weight="700" fill="#b00020">PK coach_id</text>
+<text x="372" y="516" font-size="12" font-weight="400" fill="#222">full_name</text>
+<text x="372" y="536" font-size="12" font-weight="400" fill="#222">specialization</text>
+<text x="372" y="556" font-size="12" font-weight="400" fill="#222">bio</text>
+<text x="372" y="576" font-size="12" font-weight="400" fill="#222">experience_years</text>
+<text x="372" y="596" font-size="12" font-weight="700" fill="#7a4b00">UK email</text>
+<text x="372" y="616" font-size="12" font-weight="400" fill="#222">phone</text>
+<text x="372" y="636" font-size="12" font-weight="400" fill="#222">image</text>
+<rect x="360" y="760" width="260" height="158" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="360" y="760" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="360" y="782" width="260" height="8" fill="#1d1b20"/>
+<text x="490.0" y="780" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">WORKOUTS</text>
+<text x="372" y="806" font-size="12" font-weight="700" fill="#b00020">PK workout_id</text>
+<text x="372" y="826" font-size="12" font-weight="400" fill="#222">workout_name</text>
+<text x="372" y="846" font-size="12" font-weight="400" fill="#222">fitness_goal</text>
+<text x="372" y="866" font-size="12" font-weight="400" fill="#222">level</text>
+<text x="372" y="886" font-size="12" font-weight="400" fill="#222">days_per_week</text>
+<text x="372" y="906" font-size="12" font-weight="700" fill="#0b5ed7">FK coach_id</text>
+<rect x="690" y="40" width="260" height="158" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="690" y="40" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="690" y="62" width="260" height="8" fill="#1d1b20"/>
+<text x="820.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">SUBSCRIPTIONS</text>
+<text x="702" y="86" font-size="12" font-weight="700" fill="#b00020">PK subscription_id</text>
+<text x="702" y="106" font-size="12" font-weight="700" fill="#0b5ed7">FK member_id</text>
+<text x="702" y="126" font-size="12" font-weight="700" fill="#0b5ed7">FK plan_id</text>
+<text x="702" y="146" font-size="12" font-weight="400" fill="#222">start_date</text>
+<text x="702" y="166" font-size="12" font-weight="400" fill="#222">end_date</text>
+<text x="702" y="186" font-size="12" font-weight="400" fill="#222">status</text>
+<rect x="690" y="270" width="260" height="158" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="690" y="270" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="690" y="292" width="260" height="8" fill="#1d1b20"/>
+<text x="820.0" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">PROGRESS_RECORDS</text>
+<text x="702" y="316" font-size="12" font-weight="700" fill="#b00020">PK progress_id</text>
+<text x="702" y="336" font-size="12" font-weight="700" fill="#0b5ed7">FK member_id</text>
+<text x="702" y="356" font-size="12" font-weight="400" fill="#222">record_date</text>
+<text x="702" y="376" font-size="12" font-weight="400" fill="#222">weight_kg</text>
+<text x="702" y="396" font-size="12" font-weight="400" fill="#222">body_fat_pct</text>
+<text x="702" y="416" font-size="12" font-weight="400" fill="#222">waist_cm</text>
+<rect x="690" y="500" width="260" height="198" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="690" y="500" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="690" y="522" width="260" height="8" fill="#1d1b20"/>
+<text x="820.0" y="520" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">AI_RECOMMENDATIONS</text>
+<text x="702" y="546" font-size="12" font-weight="700" fill="#b00020">PK recommendation_id</text>
+<text x="702" y="566" font-size="12" font-weight="700" fill="#0b5ed7">FK member_id</text>
+<text x="702" y="586" font-size="12" font-weight="400" fill="#222">age, weight, height</text>
+<text x="702" y="606" font-size="12" font-weight="400" fill="#222">bmi, bmi_category</text>
+<text x="702" y="626" font-size="12" font-weight="400" fill="#222">daily_calories</text>
+<text x="702" y="646" font-size="12" font-weight="400" fill="#222">protein/carbs/fats</text>
+<text x="702" y="666" font-size="12" font-weight="400" fill="#222">recommendation_json</text>
+<text x="702" y="686" font-size="12" font-weight="400" fill="#222">source ENUM</text>
+<rect x="690" y="790" width="260" height="158" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="690" y="790" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="690" y="812" width="260" height="8" fill="#1d1b20"/>
+<text x="820.0" y="810" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">WORKOUT_EXERCISES</text>
+<text x="702" y="836" font-size="12" font-weight="700" fill="#b00020">PK,FK workout_id</text>
+<text x="702" y="856" font-size="12" font-weight="700" fill="#b00020">PK,FK exercise_id</text>
+<text x="702" y="876" font-size="12" font-weight="700" fill="#b00020">PK day_number</text>
+<text x="702" y="896" font-size="12" font-weight="400" fill="#222">sets</text>
+<text x="702" y="916" font-size="12" font-weight="400" fill="#222">reps</text>
+<text x="702" y="936" font-size="12" font-weight="400" fill="#222">rest_seconds</text>
+<rect x="1020" y="40" width="260" height="158" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="1020" y="40" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="1020" y="62" width="260" height="8" fill="#1d1b20"/>
+<text x="1150.0" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">MEMBERSHIP_PLANS</text>
+<text x="1032" y="86" font-size="12" font-weight="700" fill="#b00020">PK plan_id</text>
+<text x="1032" y="106" font-size="12" font-weight="700" fill="#7a4b00">UK plan_name</text>
+<text x="1032" y="126" font-size="12" font-weight="400" fill="#222">price CHECK>=0</text>
+<text x="1032" y="146" font-size="12" font-weight="400" fill="#222">duration_months</text>
+<text x="1032" y="166" font-size="12" font-weight="400" fill="#222">features</text>
+<text x="1032" y="186" font-size="12" font-weight="400" fill="#222">is_featured</text>
+<rect x="1020" y="270" width="260" height="178" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="1020" y="270" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="1020" y="292" width="260" height="8" fill="#1d1b20"/>
+<text x="1150.0" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">PAYMENTS</text>
+<text x="1032" y="316" font-size="12" font-weight="700" fill="#b00020">PK payment_id</text>
+<text x="1032" y="336" font-size="12" font-weight="700" fill="#0b5ed7">FK member_id</text>
+<text x="1032" y="356" font-size="12" font-weight="700" fill="#0b5ed7">FK subscription_id</text>
+<text x="1032" y="376" font-size="12" font-weight="400" fill="#222">amount</text>
+<text x="1032" y="396" font-size="12" font-weight="400" fill="#222">payment_method</text>
+<text x="1032" y="416" font-size="12" font-weight="400" fill="#222">status</text>
+<text x="1032" y="436" font-size="12" font-weight="700" fill="#7a4b00">UK reference_no</text>
+<rect x="1020" y="520" width="260" height="138" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="1020" y="520" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="1020" y="542" width="260" height="8" fill="#1d1b20"/>
+<text x="1150.0" y="540" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">NUTRITION_PLANS</text>
+<text x="1032" y="566" font-size="12" font-weight="700" fill="#b00020">PK nutrition_plan_id</text>
+<text x="1032" y="586" font-size="12" font-weight="400" fill="#222">plan_name</text>
+<text x="1032" y="606" font-size="12" font-weight="400" fill="#222">fitness_goal</text>
+<text x="1032" y="626" font-size="12" font-weight="400" fill="#222">daily_calories</text>
+<text x="1032" y="646" font-size="12" font-weight="400" fill="#222">protein_g / carbs_g / fats_g</text>
+<rect x="1020" y="790" width="260" height="138" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="1020" y="790" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="1020" y="812" width="260" height="8" fill="#1d1b20"/>
+<text x="1150.0" y="810" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">EXERCISES</text>
+<text x="1032" y="836" font-size="12" font-weight="700" fill="#b00020">PK exercise_id</text>
+<text x="1032" y="856" font-size="12" font-weight="700" fill="#7a4b00">UK exercise_name</text>
+<text x="1032" y="876" font-size="12" font-weight="400" fill="#222">muscle_group</text>
+<text x="1032" y="896" font-size="12" font-weight="400" fill="#222">equipment</text>
+<text x="1032" y="916" font-size="12" font-weight="400" fill="#222">difficulty</text>
+<rect x="1320" y="520" width="260" height="158" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="1320" y="520" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="1320" y="542" width="260" height="8" fill="#1d1b20"/>
+<text x="1450.0" y="540" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">CONTACT_MESSAGES</text>
+<text x="1332" y="566" font-size="12" font-weight="700" fill="#b00020">PK message_id</text>
+<text x="1332" y="586" font-size="12" font-weight="400" fill="#222">full_name</text>
+<text x="1332" y="606" font-size="12" font-weight="400" fill="#222">email</text>
+<text x="1332" y="626" font-size="12" font-weight="400" fill="#222">subject</text>
+<text x="1332" y="646" font-size="12" font-weight="400" fill="#222">message</text>
+<text x="1332" y="666" font-size="12" font-weight="400" fill="#222">is_read</text>
+<rect x="1320" y="760" width="260" height="78" rx="8" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="1320" y="760" width="260" height="30" rx="8" fill="#1d1b20"/>
+<rect x="1320" y="782" width="260" height="8" fill="#1d1b20"/>
+<text x="1450.0" y="780" text-anchor="middle" font-size="13" font-weight="700" fill="#f7b928">SITE_SETTINGS</text>
+<text x="1332" y="806" font-size="12" font-weight="700" fill="#b00020">PK setting_key</text>
+<text x="1332" y="826" font-size="12" font-weight="400" fill="#222">setting_value</text>
+<text x="1320" y="960" font-size="12" fill="#b00020" font-weight="700">PK = Primary key</text>
+<text x="1320" y="980" font-size="12" fill="#0b5ed7" font-weight="700">FK = Foreign key</text>
+<text x="1320" y="1000" font-size="12" fill="#7a4b00" font-weight="700">UK = Unique key</text>
+</svg>

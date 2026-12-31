@@ -1,0 +1,121 @@
+/* =====================================================================
+   RESPONSIVE STYLESHEET (responsive.css)
+   Breakpoints:  1200px laptop · 992px tablet landscape · 768px tablet
+                 576px phone · 380px small phone
+   Loaded last so it overrides style.css and dashboard.css.
+   ===================================================================== */
+
+/* ---------- Large laptops ---------- */
+@media (max-width: 1200px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .ai-layout { grid-template-columns: 340px 1fr; }
+}
+
+/* ---------- Tablets landscape ---------- */
+@media (max-width: 992px) {
+    /* Public navigation becomes a slide-in panel */
+    .nav-toggle { display: flex; z-index: 1001; }
+    .nav-menu {
+        position: fixed; top: 0; right: 0; height: 100vh; width: min(340px, 85vw);
+        flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 28px;
+        padding: 100px 28px 30px; background: rgba(12,12,16,.98); border-left: 1px solid var(--border);
+        transform: translateX(100%); visibility: hidden; box-shadow: var(--shadow);
+        transition: transform .5s var(--ease), visibility .5s;
+    }
+    .nav-menu.open { transform: none; visibility: visible; }
+    .nav-links { flex-direction: column; gap: 4px; }
+    .nav-links a { display: block; font-size: 1.05rem; padding: 12px 16px; }
+    .nav-links a::after { display: none; }
+    .nav-links a.active { background: rgba(247,185,40,.08); }
+    .nav-actions { flex-direction: column; }
+    .nav-actions .btn { width: 100%; }
+
+    .ai-teaser, .reviews-layout, .contact-layout { grid-template-columns: 1fr; }
+    .rating-summary { position: static; }
+    .coach-profile, .coach-profile.reverse { grid-template-columns: 1fr; gap: 28px; }
+    .coach-profile.reverse .coach-profile-photo { order: 0; }
+    .coach-profile-photo { max-width: 420px; width: 100%; margin: 0 auto; }
+    .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 460px; }
+
+    /* App: sidebar becomes off-canvas */
+    .sidebar { transform: translateX(-100%); box-shadow: var(--shadow); }
+    .sidebar.open { transform: none; }
+    .sidebar-backdrop.show { display: block; position: fixed; inset: 0; z-index: 1050; background: rgba(0,0,0,.6); backdrop-filter: blur(3px); }
+    .app-main { margin-left: 0; }
+    .topbar #sidebarToggle { display: inline-grid; }
+    .dash-grid { grid-template-columns: 1fr 1fr; }
+    .span-2, .span-3 { grid-column: 1 / -1; }
+    .ai-layout, .profile-layout { grid-template-columns: 1fr; }
+    .ai-form, .profile-card { position: static; }
+    .auth-section { grid-template-columns: 1fr; }
+    .auth-visual { display: none; }
+}
+
+/* ---------- Tablets portrait ---------- */
+@media (max-width: 768px) {
+    .section { padding: 80px 0; }
+    .section-head { margin-bottom: 40px; }
+    .hero { min-height: auto; padding-top: calc(var(--header-h) + 60px); }
+    .hero-cta .btn { flex: 1 1 100%; }
+    .coach-stats { grid-template-columns: repeat(2, 1fr); }
+    .coach-profile { padding: 22px; }
+    .dash-grid { grid-template-columns: 1fr; }
+    .two-col { grid-template-columns: 1fr; }
+    .welcome-card { flex-direction: column-reverse; text-align: center; align-items: center; }
+    .welcome-actions { justify-content: center; }
+    .app-content { padding: 20px 16px; }
+    .topbar { padding: 0 16px; }
+    .topbar-name, .role-chip { display: none; }
+    .ai-header { flex-direction: column; text-align: center; }
+    .table-search, .filter-form input[type="search"] { width: 100%; }
+    .panel-tools, .filter-form { width: 100%; }
+    .meal-list li { grid-template-columns: 1fr; gap: 4px; }
+    .program-days { grid-template-columns: 1fr; }
+    .compare { padding: 22px; }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 576px) {
+    :root { --header-h: 66px; }
+    .container { padding: 0 16px; }
+    .brand-name { font-size: 1.35rem; }
+    .brand-logo { width: 36px; height: 36px; }
+    .hero-title { font-size: clamp(2.7rem, 13vw, 3.6rem); }
+    .hero-stat { padding: 12px 14px; }
+    .hero-stat strong { font-size: 2rem; }
+    .marquee-track span { font-size: 1.5rem; }
+    .form-row, .form-row.three, .ai-form .form-row { grid-template-columns: 1fr; }
+    .auth-card { padding: 30px 20px; margin: 30px auto; }
+    .auth-wide { padding-left: 16px !important; padding-right: 16px !important; }
+    .price-card { padding: 32px 22px; }
+    .price { font-size: 3.4rem; }
+    .result-grid { grid-template-columns: 1fr; }
+    .macro-card { flex-direction: column; text-align: center; }
+    .week-grid { grid-template-columns: 1fr; }
+    .stat-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .stat-card { flex-direction: column; align-items: flex-start; padding: 16px; gap: 10px; }
+    .stat-icon { width: 42px; height: 42px; font-size: 1rem; border-radius: 12px; }
+    .stat-value { font-size: 1.2rem; }
+    .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+    .modal-dialog { padding: 28px 20px; }
+    .flash-stack { right: 10px; width: calc(100% - 20px); }
+    .exercise-grid, .admin-coach-grid { grid-template-columns: 1fr; }
+    .admin-coach { flex-direction: column; }
+    .admin-coach img { width: 100%; height: 180px; }
+    .bmi-widget, .contact-form { padding: 24px 18px; }
+    .topbar-title { font-size: 1.5rem; }
+}
+
+/* ---------- Small phones ---------- */
+@media (max-width: 380px) {
+    .stat-grid { grid-template-columns: 1fr; }
+    .hero-stats { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .coach-stats { grid-template-columns: 1fr 1fr; }
+    .btn-lg { padding: 15px 22px; }
+}
+
+/* ---------- Large screens ---------- */
+@media (min-width: 1600px) {
+    .container { max-width: 1400px; }
+    .app-content { padding: 40px 48px; }
+}
